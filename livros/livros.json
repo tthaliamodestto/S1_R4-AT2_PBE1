@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "titulo": "A Guerra dos Tronos",
+    "autor": "George R. R. Martin",
+    "ano": 1996
+  },
+  {
+    "id": 2,
+    "titulo": "O Senhor dos Anéis",
+    "autor": "J. R. R. Tolkien",
+    "ano": 1954
+  },
+  {
+    "id": 3,
+    "titulo": "O Hobbit",
+    "autor": "J. R. R. Tolkien",
+    "ano": 1937
+  },
+  {
+    "id": 4,
+    "titulo": "Twilight",
+    "autor": "Stephenie Meyer",
+    "ano": 2008
+  },
+  {
+    "id": 5,
+    "titulo": " Tartarugas até lá embaixo",
+    "autor": "John Green",
+    "ano": 2017
+  }
+]
